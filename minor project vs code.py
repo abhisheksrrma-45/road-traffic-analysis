@@ -6,7 +6,7 @@ import pandas as pd
 # Using ONLY NumPy and Pandas
 # ============================================================
 
-# 1. LOAD DATASET
+
 df = pd.read_csv(r"C:\Users\Abhishek Sharma\OneDrive\Desktop\traffic_accidents.csv")
 
 print("\n========== ORIGINAL DATA ==========")
